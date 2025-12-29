@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master DevOps with AI in 3-4 Months and Launch Your Tech Career. Learn Linux, AWS, Docker, Kubernetes, CI/CD, AIOps and Land High-Paying Jobs. Enroll Now for ₹1,800 (90% Off)!">
+    <meta name="keywords" content="DevOps Course, AI Automation, Cloud Computing, Kubernetes, Docker, AWS, CI/CD, High-Paying Jobs">
+    <meta name="author" content="Tech Mahato">
+    <meta property="og:title" content="DevOps with AI – From Zero to Hero | Tech Mahato">
+    <meta property="og:description" content="Learn DevOps with AI Integration to launch your tech career. Enroll Now for ₹1,800 (90% Off)!">
+    <meta property="og:image" content="https://source.unsplash.com/800x300/?technology,devops">
+    <meta property="og:url" content="https://www.techmahato.com/devops-ai-course">
+    <title>DevOps with AI – From Zero to Hero | Launch Your Tech Career | Tech Mahato</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2ecc71;
+            --secondary: #3498db;
+            --background: #f8f9fa;
+            --text: #333;
+        }
+        [data-theme="dark"] {
+            --background: #1a1a1a;
+            --text: #f8f9fa;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui;
+            background: var(--background);
+            color: var(--text);
+            transition: background 0.5s, color 0.5s;
+        }
+        .hero-section {
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+            background-attachment: fixed; /* Parallax Effect */
+        }
+        .hero-section::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            left: -50px;
+            width: 100px;
+            height: 100px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+        }
+        .video-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .video-container:hover {
+            transform: scale(1.02);
+        }
+        .income-card {
+            background: var(--background);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+        .income-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .testimonial-card {
+            background: var(--background);
+            border-left: 4px solid var(--secondary);
+            position: relative;
+            padding: 20px;
+            margin: 10px;
+        }
+        .badge-hot {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            background: #e74c3c;
+            padding: 8px 15px;
+            border-radius: 25px;
+            transform: rotate(10deg);
+        }
+        .enroll-form {
+            background: var(--background);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .highlight {
+            color: var(--primary);
+            font-weight: bold;
+        }
+        .animated-text {
+            animation: fadeIn 2s infinite;
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+        /* Custom Cursor */
+        .cursor {
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--primary);
+            border-radius: 50%;
+            position: absolute;
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            transition: transform 0.1s ease-out;
+        }
+        /* Dark Mode Toggle */
+        .dark-mode-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+        /* Countdown Timer with Progress Bar */
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            width: 100px;
+            height: 100px;
+        }
+        .countdown-progress {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: conic-gradient(var(--primary) 0%, transparent 0%);
+            transition: background 1s linear;
+        }
+        .countdown-text {
+            position: absolute;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor"></div>
+
+<!-- Dark Mode Toggle -->
+<div class="dark-mode-toggle">
+    <button class="btn btn-secondary" id="dark-mode-toggle">🌙</button>
+</div>
+
+<!-- Sticky CTA Button -->
+<div class="sticky-cta">
+    <a href="https://topmate.io/techmahato/1420753" class="btn btn-danger btn-lg px-4 py-3 shadow-lg">
+        Book Now Demo Class @ 8100011825
+    </a>
+</div>
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container text-center">
+        <h1 class="animate__animated animate__fadeInDown mb-4 display-4 fw-bold" data-aos="fade-down">
+            DevOps with AI – <span class="text-warning">From Zero to Hero</span> <br>Launch Your <span class="text-warning">High-Paying Tech Career</span>
+        </h1>
+        
+        <!-- Video Embed -->
+        <div class="row justify-content-center mt-5">
+            <div class="col-lg-8 col-md-10">
+                <div class="video-container" data-aos="zoom-in">
+                    <iframe width="100%" height="400" src="https://www.youtube.com/embed/LAxauWCkdSM" 
+                    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Income Streams -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">Launch Your Career in 4 Month with 3 Source of Income</h2>
+        <div class="row">
+            <!-- Tech Job Column -->
+            <div class="col-md-4" data-aos="fade-right">
+                <div class="income-card">
+                    <div class="badge-hot text-white">HOT</div>
+                    <h3 class="text-primary">🚀 Land DevOps Jobs</h3>
+                    <ul class="mt-3">
+                        <li>
+                            <strong>💰 Earn ₹8-25 LPA as DevOps Engineer:</strong><br>
+                            <em>"DevOps is the most in-demand tech skill in 2025"</em>
+                        </li>
+                        <li>
+                            <strong>🤖 AI-Powered Automation:</strong><br>
+                            <em>"AI is the Future of Tech Industries"</em>
+                        </li>
+                        <li>
+                            <strong>📚 Mocke Interview:</strong><br>
+                            <em>"Comprehensive DevOps interview preparation"</em>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Freelance Column -->
+            <div class="col-md-4" data-aos="fade-up">
+                <div class="income-card">
+                    <div class="badge-hot text-white">HOT & NEW</div>
+                    <h3 class="text-primary">💼 DevOps Freelancing</h3>
+                    <ul class="mt-3">
+                        <li>
+                            <strong>🚀 Build DevOps Digital Port-Folio</strong><br>
+                            <em>"Showcase You Skill Via Sample Project"</em>
+                        </li>
+                        <li>
+                            <strong>☁️ Collaborate with Freelancer/Company </strong><br>
+                            <em>"Earn ₹50k-1L/month as cloud consultant""</em>
+                        </li>
+                        <li>
+                            <strong>🔗 LinkedIn for DevOps Professionals</strong><br>
+                            <em>"Attract recruiters with optimized profile"</em>
+                        </li>
+                        <li>
+                            <strong>🎯 AI-Powered Work Automation</strong><br>
+                            <em>"AI Tools to Automate Client Daily Task"</em>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Content Creator Column -->
+            <div class="col-md-4" data-aos="fade-left">
+                <div class="income-card">
+                    <div class="badge-hot text-white">Trending</div>
+                    <h3 class="text-primary">📢 DevOps Content</h3>
+                    <ul class="mt-3">
+                        <li>
+                            <strong>🌟 Become DevOps Influencer</strong><br>
+                            <em>"Share tutorials and build audience"</em>
+                        </li>
+                        <li>
+                            <strong>✍️ Technical Blogging</strong><br>
+                            <em>"Monetize your DevOps knowledge"</em>
+                        </li>
+                        <li>
+                            <strong>👻 Ghostwriting for Tech Firms</strong><br>
+                            <em>"Write Docs/POC for DevOps anonymously"</em>
+                        </li>
+                        <li>
+                            <strong>🖥️ Open Source Contributions</strong><br>
+                            <em>"Build reputation in DevOps community"</em>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Course Curriculum -->
+<!-- Course Curriculum -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">What You Will Learn?</h2>
+        <div class="row g-4">
+            <!-- Foundation Modules -->
+            <div class="col-md-6" data-aos="fade-right">
+                <div class="income-card h-100">
+                    <h4 class="text-primary mb-4">📚 Foundation Modules</h4>
+                    <ul class="features-list">
+                        <li class="mb-3">
+                            <strong>Module 1: Introduction to DevOps & AI</strong>
+                            <p class="m-0">DevOps evolution, AI basics, AIOps synergy, real-world automation examples</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 2: Career Opportunities</strong>
+                            <p class="m-0">High-demand roles, salary insights, top hiring companies in 2025</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 3: Learning Path</strong>
+                            <p class="m-0">Who should take this course, required skills, DevOps mindset</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 4: T-Shaped Skills</strong>
+                            <p class="m-0">Breadth vs depth, DevOps skill matrix, self-analysis tools</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Core Technical Skills -->
+            <div class="col-md-6" data-aos="fade-left">
+                <div class="income-card h-100">
+                    <h4 class="text-primary mb-4">🛠️ Core Technical Skills</h4>
+                    <ul class="features-list">
+                        <li class="mb-3">
+                            <strong>Module 5: Linux & Networking</strong>
+                            <p class="m-0">Essential commands, file systems, networking basics, AI command generation</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 6: Shell Scripting with AI</strong>
+                            <p class="m-0">Bash fundamentals, automation, ChatGPT for scripting, prompt engineering</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 7: AWS Cloud</strong>
+                            <p class="m-0">EC2, S3, Lambda, VPC, deploying 3-tier apps, AI cloud automation</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 8: Git & GitHub</strong>
+                            <p class="m-0">Version control, collaboration workflows, AI for commit messages</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Containerization & Orchestration -->
+            <div class="col-md-6" data-aos="fade-right">
+                <div class="income-card h-100">
+                    <h4 class="text-primary mb-4">🐳 Containerization & Orchestration</h4>
+                    <ul class="features-list">
+                        <li class="mb-3">
+                            <strong>Module 9: Docker</strong>
+                            <p class="m-0">Container basics, Dockerfiles, image scanning with AI tools</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 10: Kubernetes</strong>
+                            <p class="m-0">Architecture, deployments, services, AI for YAML troubleshooting</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- CI/CD & Monitoring -->
+            <div class="col-md-6" data-aos="fade-left">
+                <div class="income-card h-100">
+                    <h4 class="text-primary mb-4">⚡ CI/CD & Monitoring</h4>
+                    <ul class="features-list">
+                        <li class="mb-3">
+                            <strong>Module 11: Pipeline Automation</strong>
+                            <p class="m-0">Jenkins, GitHub Actions, AI test generation, deployment strategies</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 12: Observability</strong>
+                            <p class="m-0">Prometheus, Grafana, ELK stack, AI-powered monitoring tools</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Advanced Topics -->
+            <div class="col-md-6" data-aos="fade-right">
+                <div class="income-card h-100">
+                    <h4 class="text-primary mb-4">🤖 Advanced AI Integration</h4>
+                    <ul class="features-list">
+                        <li class="mb-3">
+                            <strong>Module 13: AI Troubleshooting</strong>
+                            <p class="m-0">LLMs for failure detection, log analysis, root cause identification</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 14: AIOps Fundamentals</strong>
+                            <p class="m-0">Anomaly detection, auto-remediation, forecasting with AI</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 15: DevSecOps</strong>
+                            <p class="m-0">Security scanning, threat modeling, AI for vulnerability detection</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Practical Application -->
+            <div class="col-md-6" data-aos="fade-left">
+                <div class="income-card h-100">
+                    <h4 class="text-primary mb-4">🎯 Practical Application</h4>
+                    <ul class="features-list">
+                        <li class="mb-3">
+                            <strong>Module 16: 25 Production Projects</strong>
+                            <p class="m-0">Microservices on EKS, monitoring stacks, AI chatbots, S3 websites</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Module 17-20: Career Launchpad</strong>
+                            <p class="m-0">Resume building, LinkedIn optimization, interview prep, freelancing, content creation, AI agents</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- AI Tools Integration -->
+        <div class="row mt-4">
+            <div class="col-12" data-aos="fade-up">
+                <div class="income-card">
+                    <h4 class="text-primary mb-4">🧠 AI Tools Integrated Throughout the Course</h4>
+                    <div class="row">
+                        <div class="col-md-3">
+                            <h5>Code Generation</h5>
+                            <ul>
+                                <li>ChatGPT</li>
+                                <li>Copilot</li>
+                                <li>CodeWhisperer</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-3">
+                            <h5>Troubleshooting</h5>
+                            <ul>
+                                <li>K8sGPT</li>
+                                <li>ChatOps</li>
+                                <li>Logz.io</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-3">
+                            <h5>Security</h5>
+                            <ul>
+                                <li>Snyk</li>
+                                <li>TruffleHog</li>
+                                <li>Aqua</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-3">
+                            <h5>Monitoring</h5>
+                            <ul>
+                                <li>Dynatrace AI</li>
+                                <li>New Relic AI</li>
+                                <li>Elastic AIOps</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Testimonials -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">What Our Students Say</h2>
+        <div class="row">
+            <div class="col-md-4" data-aos="fade-right">
+                <div class="testimonial-card">
+                    <p>"This DevOps course helped me switch from support to cloud engineer role!"</p>
+                    <h5 class="text-primary">- Rahul, Cloud Engineer</h5>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up">
+                <div class="testimonial-card">
+                    <p>"The AI integration in DevOps concepts is revolutionary. Landed job in 4 months."</p>
+                    <h5 class="text-primary">- Priya, DevOps Engineer</h5>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-left">
+                <div class="testimonial-card">
+                    <p>"From zero to hero indeed! Now earning 6 figures as freelance DevOps consultant."</p>
+                    <h5 class="text-primary">- Aman, DevOps Consultant</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Enrollment Section -->
+<section class="py-5 bg-dark text-white">
+    <div class="container">
+        <div class="enroll-form" data-aos="zoom-in">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h2 class="fw-bold text-warning">Enroll Now! Only 8 Seats for Live Class</h2>
+                    <div class="d-flex align-items-center mt-3">
+                        <h3 class="text-danger me-3">80% Discount | Just ₹16,000/-</h3>  <!-- Kept red -->
+                        <del class="text-warning">₹80,000/-</del>  <!-- Changed to yellow -->
+                    </div>
+                    <p class="text-danger me-3">Offer Ends in: <span id="countdown" class="fw-bold text-danger">48:00:00</span></p>  <!-- Changed to red -->
+                </div>
+                <div class="col-md-4 text-center">
+                    <a href="https://topmate.io/techmahato/1420753" target="_blank" class="btn btn-primary btn-lg px-5">
+                        Enroll Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">Frequently Asked Questions (सामान्य प्रश्न)</h2>
+        <div class="accordion" id="faqAccordion">
+            <!-- Original English FAQs -->
+            <div class="accordion-item" data-aos="fade-right">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        Do I need prior DevOps experience?
+                    </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show">
+                    <div class="accordion-body">
+                        No! The course starts from absolute basics and takes you to advanced levels.
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Hindi/Hinglish FAQs -->
+            <div class="accordion-item" data-aos="fade-left">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                        क्या मुझे पहले DevOps का Experience चाहिए?
+                    </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        नहीं! कोर्स Basic से शुरू करके Advanced Level तक ले जाता है।
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item" data-aos="fade-right">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                        मैंने अभी College Complete किया है, क्या यह कोर्स मेरे लिए है?
+                    </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        बिल्कुल! यह कोर्स Freshers के लिए Perfect है और High-Paying DevOps Jobs दिलाने में Help करता है।
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item" data-aos="fade-left">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                        क्या यह कोर्स IT Support Professionals के लिए उपयोगी है?
+                    </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        हाँ, यह कोर्स आपको Support Role से DevOps Role में Transition करने में Help करेगा।
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item" data-aos="fade-right">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                        मुझे पहले से Linux आता है, फिर भी यह कोर्स करूँ?
+                    </button>
+                </h3>
+                <div id="faq6" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        हाँ! इसमें 25+ Real-World Projects हैं जो Kubernetes, AWS, CI/CD और AIOps पर Based हैं। यह Projects Production Environment के Experience पर Based हैं।
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item" data-aos="fade-left">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                        क्या इस कोर्स के बाद Remote Jobs मिलेंगी?
+                    </button>
+                </h3>
+                <div id="faq7" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        निश्चित रूप से! DevOps Roles में सबसे ज्यादा Remote Opportunities हैं और Global Companies भी Hire कर रही हैं।
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item" data-aos="fade-right">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                        यह कोर्स दूसरों से कैसे अलग है?
+                    </button>
+                </h3>
+                <div id="faq8" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        AI-Powered Learning + Hands-on Projects + Job Focused Content = Complete Career Solution
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    // Initialize AOS
+    AOS.init({
+        duration: 1000,
+        once: true,
+    });
+
+    // Custom Cursor
+    const cursor = document.querySelector('.cursor');
+    document.addEventListener('mousemove', (e) => {
+        cursor.style.left = e.pageX + 'px';
+        cursor.style.top = e.pageY + 'px';
+    });
+
+    // Dark Mode Toggle
+    const toggleBtn = document.getElementById('dark-mode-toggle');
+    toggleBtn.addEventListener('click', () => {
+        document.body.setAttribute('data-theme', document.body.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+
+    // Countdown Timer
+    let timeLeft = 48 * 60 * 60;
+    const updateTimer = () => {
+        const hours = Math.floor(timeLeft / 3600).toString().padStart(2, '0');
+        const minutes = Math.floor((timeLeft % 3600) / 60).toString().padStart(2, '0');
+        const seconds = (timeLeft % 60).toString().padStart(2, '0');
+        document.getElementById('countdown').textContent = `${hours}:${minutes}:${seconds}`;
+        timeLeft--;
+        if(timeLeft < 0) clearInterval(timer);
+    };
+    const timer = setInterval(updateTimer, 1000);
+</script>
+
+</body>
+</html>
